@@ -527,7 +527,7 @@ function App() {
       )}
 
       {/* Creator Badge */}
-      <a
+      {/* <a
         href="https://siddardhabvs.vercel.app/"
         target="_blank"
         rel="noopener noreferrer"
@@ -547,7 +547,7 @@ function App() {
           Built by <strong>Siddardha</strong>{" "}
           <span className="creator-arrow">↗</span>
         </span>
-      </a>
+      </a> */}
     </div>
   );
 }
